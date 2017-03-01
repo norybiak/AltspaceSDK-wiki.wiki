@@ -1,3 +1,5 @@
+Created by: NorybiaK (Kai)  
+Source: [Aframe-gltf](https://github.com/norybiak/Aframe-gltf)
 
 
 ##About
