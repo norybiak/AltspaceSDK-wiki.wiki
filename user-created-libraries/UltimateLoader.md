@@ -1,6 +1,3 @@
-# UltimateLoader
-A tool to load objects of various types for Three.js
-
 ## Files types
 Currently accepted object file types:
 * .obj
@@ -8,15 +5,11 @@ Currently accepted object file types:
 * .dae
 * .gltf
 
-Currently accepted image file types (will be mapped to plane):
+Currently accepted image file types:
 * .jpeg / .jpg
 * .png
 
 **IMPORTANT:** Your objects aren't guaranteed  to load correctly. Some models may not have been converted correctly or weren't setup right.
-
-Currently accepted textures file types:
-* .jpeg / .jpg
-* .png
 
 **IMPORTANT:** Your .mtl files must be named that same as the object file and placed in the same directory.
 
@@ -27,7 +20,7 @@ If true, the objects will load incrementally. Default is false.
 **WARNING:** Loading time is drastically increased if queue is used. This is for special cases when you really need to load the objects incrementally.
 
 bool `UltimateLoader.loadImagesOnPlane`  
-If true, images will be loaded onto a plane. Default is false.
+If true, images will load onto a plane. Default is false.
 
 int `UltimateLoader.imageSize`  
 The initial size of the image when loading onto a plane. Default is 32. 
