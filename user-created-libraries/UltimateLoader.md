@@ -22,8 +22,12 @@ If true, the objects will load incrementally. Default is false.
 
 **WARNING:** Loading time is drastically increased if queue is used. This is for special cases when you really need to load the objects incrementally.
 
+***
+
 bool `UltimateLoader.loadImagesOnPlane`  
 If true, images will load onto a plane. Default is false.
+
+***
 
 int `UltimateLoader.imageSize`  
 The initial size of the image when loading onto a plane. Default is 32. 
