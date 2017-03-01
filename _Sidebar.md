@@ -6,4 +6,4 @@
 * [[Resources]]
 * [[How to contribute]]
 * User Created Libraries
-  * [[user-created-libraries/UltimateLoader]]
+  * [[UltimateLoader]]
