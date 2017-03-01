@@ -7,3 +7,4 @@
 * [[How to contribute]]
 * User Created Tools/Libraries
   * [[UltimateLoader]]
+  * [[Aframe-gltf]]
