@@ -1,3 +1,6 @@
+Created by: NorybiaK (Kai)
+Source: [UltimateLoader](https://github.com/norybiak/UltimateLoader)
+
 ## Files types
 Currently accepted object file types:
 * .obj
