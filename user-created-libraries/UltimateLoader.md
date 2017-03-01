@@ -17,26 +17,26 @@ Currently accepted image file types:
 **IMPORTANT:** Your .mtl files must be named that same as the object file and placed in the same directory.
 
 ## Config
-bool `UltimateLoader.useQueue`  
+bool **`UltimateLoader.useQueue`**  
 If true, the objects will load incrementally. Default is false.
 
 **WARNING:** Loading time is drastically increased if queue is used. This is for special cases when you really need to load the objects incrementally.
 
 ***
 
-bool `UltimateLoader.loadImagesOnPlane`  
+bool **`UltimateLoader.loadImagesOnPlane`**  
 If true, images will load onto a plane. Default is false.
 
 ***
 
-int `UltimateLoader.imageSize`  
+int **`UltimateLoader.imageSize`**  
 The initial size of the image when loading onto a plane. Default is 32. 
 
 **Note**: The imageSize is used when creating a THREE.PlaneGeometry. If loadImagesOnPlane is false, imageSize is ignored. The image's aspect ratio will be maintained.
 
 ## Using UltimateLoader
 
-There are two methods you can use to load objects. 
+There are two methods you can use to load objects: 
 * UltimateLoader.load(path, callback);
 * UltimateLoader.multiload(arrayOfPaths, callback);
 
