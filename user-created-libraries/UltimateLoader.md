@@ -83,3 +83,23 @@ UltimateLoader.multiload(objectUrls, function(objects)
   }
 });
 ```
+### Alternative callback method
+Great for keeping things clear.
+```javascript
+function onLoad(object)
+{
+     //do work
+}
+
+UltimateLoader.load('path/to/model', onLoad);
+```
+
+```javascript
+
+function onLoad(objects)
+{
+     //do work
+}
+
+UltimateLoader.multiload(models, onLoad);
+```
