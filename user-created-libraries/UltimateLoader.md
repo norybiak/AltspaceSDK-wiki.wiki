@@ -1,10 +1,10 @@
 Created by: NorybiaK (Kai)  
 Source: [UltimateLoader](https://github.com/norybiak/UltimateLoader)
 
-##Why should I use this?
+##About
 UltimateLoader is a tool that helps you load 3D assets and 2D images in a simple and consistent way. You don't have to worry about messing with the different loaders and confusing code. Just provide the path to the asset and UltimateLoader will take care of the rest.
 
-## Files types
+## Accepted File types
 Currently accepted object file types:
 * .obj
 * .json
