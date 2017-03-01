@@ -1,4 +1,4 @@
-Created by: NorybiaK (Kai)
+Created by: NorybiaK (Kai)  
 Source: [UltimateLoader](https://github.com/norybiak/UltimateLoader)
 
 ## Files types
