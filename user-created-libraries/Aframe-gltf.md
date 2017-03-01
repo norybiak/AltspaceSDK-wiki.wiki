@@ -1,4 +1,6 @@
-# Aframe-gltf
+
+
+##About
 gLTF loader component and primitive compatible with a-frame 0.3.0
 
 ## Files types
