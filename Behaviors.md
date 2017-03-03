@@ -32,7 +32,7 @@ function MyBehavior(config) {
 ##Core functions
 
 ###function awake(o)
-Awake is called before start and update. You'll want to use awake for initiating variables and doing other initialization.
+Awake is called before start and update.
     
 Notice that awake is given o. o in this case is the object3D in which the behavior is attached to. You can name o to whatever you want, but it's better to create a variable called object3d and assign o to it (based on the basic layout above).
 
@@ -46,8 +46,7 @@ function awake(o) {
 ```
 
 ###function start()
-Start is called after awake and before update. You can generally do everything in awake and not have to use start, but since it runs after awake, it's very useful for calling functions that wouldn't work before initialization (i.e. async operations, parsing config options, etc...).
-
+Start is called after awake and before update. 
 Example:
 ```javascript
 function start() {
@@ -55,7 +54,7 @@ function start() {
 }
 ```
 ###function update()
-Update is called on every frame after awake and start has finished working. This function is used for animating an object3d and running logic of sorts.
+Update is called on every frame after awake and start has finished working.
 
 Example:
 ```javascript
