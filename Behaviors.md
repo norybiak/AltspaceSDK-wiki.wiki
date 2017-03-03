@@ -6,20 +6,24 @@ Behaviors are functions that make objects do stuff. It's a pattern that promotes
 Start, update, and config are optional. Awake is technically optional too, but without awake you won't have easy access to the object3d.
 
 ```javascript
-function MyBehavior(config) {
+function MyBehavior(config) 
+{
 
     var config = config || null;
     var object3d;
     
-    function awake(o) {
+    function awake(o) 
+    {
          object3d = o;
     }
 
-    function start() {
+    function start() 
+    {
 
     }
 
-    function update() {
+    function update() 
+    {
 
     }
     
@@ -38,7 +42,8 @@ Notice that awake is given o. o in this case is the object3D in which the behavi
 
 Example:
 ```javascript
-function awake(o) {
+function awake(o) 
+{
     object3d = o;
     otherVar = otherStuff;
     runFunction();
@@ -47,26 +52,28 @@ function awake(o) {
 
 ###function start()
 Start is called after awake and before update. 
+
 Example:
 ```javascript
-function start() {
+function start() 
+{
    //All initialization is done, run the important functions that depended on the init.
 }
 ```
 ###function update()
-Update is called on every frame after awake and start has finished working.
+Update is called on every frame after awake and start have finished working.  
 
 Example:
 ```javascript
-function start(optionalParam) {
+function start(optionalParam) 
+{
      //this will move the object 0.001 units on y (upwards).
      object3d.position.y += 0.001;
 }
 ```
 
 ##Other functions
-You can create other functions within the behavior that support the core functions and any config options.
-
+You can create other functions within the behavior that support the core functions and any config options. You can see an example below (getVec3FromString(str)).
 #Example
 This example uses oOblik's [native component library](https://github.com/oOblik/AltspaceVR-Native-Components-JS)  
 
