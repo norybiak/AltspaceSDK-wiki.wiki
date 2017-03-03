@@ -22,7 +22,8 @@ function MyBehavior(config) {
     function update() {
 
     }
-
+    
+    //only return what you need to be exposed. If you don't use start or update, don't return it.
     return { awake: awake, start: start, update: update };
 }
 
@@ -31,25 +32,26 @@ function MyBehavior(config) {
 ##Core functions
 
 ###function awake(o)
-Awake is called before start and update. You'll want to use awake for initiating variables and doing other initialization.  
+Awake is called before start and update. You'll want to use awake for initiating variables and doing other initialization.
+    
 Notice that awake is given o. o in this case is the object3D in which the behavior is attached to. You can name o to whatever you want, but it's better to create a variable called object3d and assign o to it (based on the basic layout above).
 
 Example:
 ```javascript
 function awake(o) {
     object3d = o;
-    otherVar = otherStuff; 
+    otherVar = otherStuff;
+    runFunction();
 }
 ```
 
 ###function start()
-Start is called after awake and before update. You can generally do everything in awake and not have to use start, but in case of async operations or separating logic, you can (and should) use start. It's the last function called that has initialization control over the behavior.
+Start is called after awake and before update. You can generally do everything in awake and not have to use start, but since it runs after awake, it's very useful for calling functions that wouldn't work before initialization (i.e. async operations, parsing config options, etc...).
 
 Example:
 ```javascript
 function start() {
-   //do stuff with optionalParam
-   //do other stuff
+   //All initialization is done, run the important functions that depended on the init.
 }
 ```
 ###function update()
