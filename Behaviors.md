@@ -1,5 +1,5 @@
 ##What are behaviors?
-Behaviors are functions that make objects do stuff. It's a pattern that promotes cleaner reusable code.
+Behaviors are functions that make objects do stuff. It's a pattern that promotes cleaner and reusable code.
 
 ##Basic layout
 
